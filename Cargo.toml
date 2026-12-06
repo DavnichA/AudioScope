@@ -1,0 +1,23 @@
+[package]
+name = "audioscope"
+version = "0.3.2"
+edition = "2024"
+license = "MIT"
+description = "AudioScope — offline audio spectrogram analyser and player"
+
+[dependencies]
+eframe = "0.31"
+rfd = "0.15"
+rodio = { version = "0.20", features = ["symphonia-all"] }
+rustfft = "6"
+image = "0.25"
+symphonia = "0.5"
+ab_glyph = "0.2"
+epaint_default_fonts = "0.31"
+
+# Keep DSP and codec loops fast for ordinary `cargo run` as well as release builds.
+[profile.dev]
+opt-level = 3
+
+[profile.dev.package."*"]
+opt-level = 3

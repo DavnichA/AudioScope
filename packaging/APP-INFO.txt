@@ -1,0 +1,10 @@
+Product: AudioScope
+Version: 0.3.2
+Application ID: app.audioscope.desktop
+Description: Offline audio spectrogram analyser and player.
+Описание: Локальный анализатор аудиоспектра и аудиоплеер.
+Опис: Локальний аналізатор аудіоспектра й аудіопрогравач.
+Interface languages: English, Русский, Українська
+Technology: Native Rust / egui, Symphonia, rustfft, rodio
+Audio stays on the user's computer. Opening and analysis do not upload audio.
+Installer signatures: macOS ad-hoc only; Windows unsigned.

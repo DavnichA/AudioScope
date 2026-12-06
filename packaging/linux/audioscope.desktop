@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=AudioScope
+Comment=Audio spectrogram analyser and player
+Comment[ru]=Анализатор спектра и аудиоплеер
+Comment[uk]=Аналізатор спектра й аудіопрогравач
+Exec=audioscope
+Icon=audioscope
+Terminal=false
+Categories=AudioVideo;Audio;
